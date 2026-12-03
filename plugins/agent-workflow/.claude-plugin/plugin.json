@@ -1,11 +1,11 @@
 {
   "name": "agent-workflow",
-  "version": "1.1.0",
-  "description": "Multi-agent orchestration workflows — spawn an Agent Team to analyze one topic from multiple perspectives (dev / QA / perf / arch), each in its own split pane",
+  "version": "1.2.0",
+  "description": "Multi-agent orchestration workflows — analyze one topic from multiple perspectives (dev / QA / perf / arch), each as its own Claude: an Agent Team in tmux split panes or in-process, or Claude agents in Herdr panes",
   "author": {
     "name": "Jonggyu Lee",
     "url": "https://github.com/jglee1027"
   },
   "license": "Apache-2.0",
-  "keywords": ["agent-team", "multi-perspective", "orchestration", "parallel", "review", "analysis"]
+  "keywords": ["agent-team", "multi-perspective", "orchestration", "parallel", "review", "analysis", "herdr"]
 }
