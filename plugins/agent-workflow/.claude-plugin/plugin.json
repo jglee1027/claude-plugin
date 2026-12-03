@@ -1,6 +1,6 @@
 {
   "name": "agent-workflow",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Multi-agent orchestration workflows — analyze one topic from multiple perspectives (dev / QA / perf / arch), each as its own Claude: an Agent Team in tmux split panes or in-process, or Claude agents in Herdr panes",
   "author": {
     "name": "Jonggyu Lee",
