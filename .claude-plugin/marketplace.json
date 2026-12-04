@@ -25,7 +25,7 @@
       "name": "agent-workflow",
       "source": "./plugins/agent-workflow",
       "description": "Multi-agent orchestration workflows — analyze one topic from multiple perspectives (dev / QA / perf / arch), each as its own Claude: an Agent Team in tmux split panes or in-process, or Claude agents in Herdr panes",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "author": {
         "name": "Jonggyu Lee"
       },
